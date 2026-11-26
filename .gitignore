@@ -1,0 +1,12 @@
+node_modules/
+dist/
+artifacts/
+.firebase/
+*.log
+
+# secrets: never commit
+.env
+*.keystore
+*.jks
+*.key
+google-services.json
