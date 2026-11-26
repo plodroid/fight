@@ -12,7 +12,7 @@ One checklist per milestone. A box is ticked only with evidence: a passing test,
 - [x] `ci.yml`: typecheck, unit tests, build
 - [x] `web.yml`: Pages deploy from `main`
 - [x] Living docs: ARCHITECTURE, PROGRESS, DECISIONS
-- [ ] Exit check: hello screen live on Pages, CI green (see bottom of this file once verified)
+- [x] Exit check: hello screen live at https://plodroid.github.io/fight/ (build 49fd986, checked at 1920×1080); CI green on `dev` and `main`
 
 Deferred from the full `ci.yml` list (spec 16.5), each added with the milestone that gives it something to check: lint (M1), determinism (M2), fit (M3), maps (M5), rules (M6), Playwright smoke (M1).
 
