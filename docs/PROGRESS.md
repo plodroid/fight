@@ -64,3 +64,11 @@ Deferred from the full `ci.yml` list (spec 16.5), each added with the milestone 
 ## M8: Content, polish, real-TV performance
 
 - [ ] Exit: section 3 budgets met on plodroid's TCL; QA checklist passed
+
+## Session log 2026-11-26 (paused mid-M1)
+
+- [x] `packages/content`: Lost Woods palette, `tuning.json`, 6 weapons × 11 moves as data, map format types
+- [x] `packages/sim`: fixed-point sim (one Int32Array, 528 ints), xorshift32, sin LUT, swept collision, jumps/coyote/buffers/short hop, wall cling, dodge/dash/gravity cancel, attacks with charge, knockback + DI + hitstun + hitstop + KO prediction, projectiles, weapon drops/throw, hazards, KOs/respawn, stock/timed end, checksum
+- [x] Bots (4 levels, delayed observation)
+- [ ] Knockback calibration (`calibrate.test.ts` skipped until tuned)
+- [ ] Next: determinism tests, then the WebGL renderer + input + audio in `apps/game`
